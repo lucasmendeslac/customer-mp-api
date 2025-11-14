@@ -1,0 +1,15 @@
+{
+  "priority": 5,
+  "request": {
+    "method": "POST",
+    "urlPath": "/customers"
+  },
+  "response": {
+    "status": 400,
+    "fixedDelayMilliseconds": 500,
+    "bodyFileName": "post-customer-error-response.json",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "request": {
+        "method": "GET",
+        "url": "/customers/3"
+    },
+    "response": {
+        "fixedDelayMilliseconds": 1000,
+        "status": 200,
+        "bodyFileName": "customer-3-response.json",
+        "headers": {
+            "Content-Type": "application/json"
+        }
+    }
+}

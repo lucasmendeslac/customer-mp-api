@@ -1,0 +1,14 @@
+{
+  "NOMECLIENTE": "João da Silva",
+  "DATANASCIMENTOCLIENTE": "1985-06-15",
+  "DATAEMPRESA": "2023-01-01",
+  "NOMEMAECLIENTE": "Maria da Silva",
+  "ENDERECO-RUA": "Rua das Flores",
+  "ENDERECO-NRO": "123",
+  "ENDERECO-CIDADE": "São Paulo",
+  "ENDERECO-BAIRRO": "Centro",
+  "ENDERECO-CEP": "01000-000",
+  "STATUSCLIENTE": "Ativo",
+  "STATUSCODE": 0,
+  "STATUSDESCRICAO": "ok"
+}
